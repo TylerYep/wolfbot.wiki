@@ -33,3 +33,8 @@ pytest -vv [-s to see print/logging output] [unit_test/ or integration_test/]
 ```
 python profile.py
 ```
+
+* Coverage Testing
+```
+pytest --cov=src --cov-report=html unit_test/
+```
