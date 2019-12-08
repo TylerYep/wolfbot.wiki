@@ -1,4 +1,4 @@
-# Results (October 2019):
+# Results (October 2019)
 ROLES = ('Robber', 'Drunk', 'Wolf', 'Troublemaker', 'Seer', 'Minion')
 NUM_CENTER = 2
 
