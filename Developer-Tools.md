@@ -4,6 +4,7 @@
 This project doesn't have any significant dependencies (yet), so for now it is best to always update to the latest requirements.
 ```
 pur -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ## Testing
