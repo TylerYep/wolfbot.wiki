@@ -46,9 +46,12 @@ find . -iname "*.py" ! -iname "*_test.py" | xargs pylint
 find . -iname "*_test.py" | xargs pylint
 ```
 
-Also, check style guidelines using PyCodeStyle:
+Also, check style guidelines with auto-formatter:
 ```
-pycodestyle --show-source .
+isort -y
+black . -l 100
+flake8 .
+pycodestyle .
 ```
 
 ## Profiling
