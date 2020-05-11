@@ -45,7 +45,7 @@ Simplified version (some cycles exist)
 
 #### src/
 ```
-main.py         (const, algorithms, one_night, stats)
+main.py         (const, one_night, replay)
 const.py        ()
 |-- statements.py   (const)
 |-- util.py         (const)
