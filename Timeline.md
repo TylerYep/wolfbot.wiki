@@ -1,7 +1,8 @@
 ## May 2020
-Mostly updated requirements and added additional tooling to make style maintenance easier. `Black` + `isort` is my new standard for code formatting, and that has saved me a ton of time instead of getting every little detail perfect in this codebase. I think that was important for my learning early on, but now I'm happy to just let the formatter do its thing.
+Starting to make more progress on Interactive Mode, which is helping me see how a human would play the game and what oddities are there in my implementation.
 
-Added code coverage badges and cleaned up a lot of the testing and flows in the project, particularly around replays.
+## April 2020
+Mostly updated requirements and added additional tooling to make style maintenance easier. `Black` + `isort` is my new standard for code formatting, and that has saved me a ton of time instead of getting every little detail perfect in this codebase. I think that was important for my learning early on, but now I'm happy to just let the formatter do its thing. Also added code coverage badges and cleaned up a lot of the testing and flows in the project, particularly around replays.
 
 ## November 2019
 Moving some directories around, with the goal of making it simple to run WolfBot configs and commands from a single client-facing Python script, and being more intentional about client-facing exports. Added a pre-commit git hook to run unit and integration tests before every commit. Tried the cached solver again, framed as the 0-1 knapsack problem, but ran into two difficulties: I have to use a top-down approach because I cannot enumerate all possible states (I don't have weights), and I have to explore separate cases for when a statement is added vs negated and added. Ultimately a dead end, but I still think there's some optimizations to be done.
