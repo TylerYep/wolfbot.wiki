@@ -1,8 +1,7 @@
-Welcome to the WolfBot Wiki!
-
+## Welcome to the WolfBot Wiki!
 
 The project executes the following steps:
-* Assign roles to each player. Each player knows their role at the start
+* Assign roles to each player. Each player knows their role at the start.
 * Night falls, and role switching, stealing, and peeking occurs. Some players gain more information.
 * Everyone wakes up and discussion begins.
   * Each player can reveal as much information as they want, but all players must give their primary statement (I am role X and did Y.) by the end of the statement round.
@@ -11,3 +10,5 @@ The project executes the following steps:
 * After discussion ends, all players must vote on who the Wolf is.
   * Evil players do not vote for Wolves, so they instead vote for any other player. They cannot verbally communicate who they intend to vote for ahead of time, but they still might figure out a way to all vote for the same player.
   * If there are no Wolves, everyone should vote for the person to their right (or otherwise make all players receive one vote each).
+* The votes are tallied and the winning team is determined according to the game rules.
+* Statistics for many games are calculated to determine Player success.
