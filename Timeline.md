@@ -1,5 +1,9 @@
 ## May 2020
-Starting to make more progress on Interactive Mode, which is helping me see how a human would play the game and what oddities are there in my implementation.
+This month marks the great FrozenSet refactor, which included converting the fields of every Statement fixture in the project and rewriting a lot of tests and classes. The benefits of this change were substantial, as using the same type everywhere allows stricter type-checking, faster runs, and consistency across the project thanks to a few forcibly-made regexes.
+
+Additionally, I finally found better ways to refactor the switching solver to avoid nonlocal variables, and more optimized parameter passing to make it very efficient. Overall, these optimizations converted ~13 seconds into ~2 seconds for 100 games, which I'm very happy with. The entire ecosystem of profiling, type-checking, unit and integration testing, and linting is all working to make this project the best Python code I've ever written.
+
+Made more progress on Interactive Mode, which is helping me see how a human would play the game and what oddities are there in my implementation.
 
 ## April 2020
 Mostly updated requirements and added additional tooling to make style maintenance easier. `Black` + `isort` is my new standard for code formatting, and that has saved me a ton of time instead of getting every little detail perfect in this codebase. I think that was important for my learning early on, but now I'm happy to just let the formatter do its thing. Also added code coverage badges and cleaned up a lot of the testing and flows in the project, particularly around replays.
