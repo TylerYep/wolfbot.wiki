@@ -11,7 +11,6 @@
   * Insomniac testing is very confusing to me.
   * Test constructors more thoroughly.
   * Make_prediction needs more thorough testing.
-  * Should all object constructors take in a list and convert it to a tuple manually, for easy JSONing?
 
 * Design Considerations:
   * Rethink Wolf characters and how the class mechanics work before writing their tests. This may be the next big step in the project, or I might go back to multi-statement.
@@ -19,5 +18,4 @@
   * Creating a directed statement index dependency graph to use in conjunction with the solver. Find the hubs and find statements that don't connect very much with the graph.
 
 * Small Stories:
-  * Make train.py run from main.py
   * better eval function for minion / tanner / wolf
