@@ -3,8 +3,7 @@
 * Big Directional Goals:
   * Host on AWS
   * UI and secure move API
-  * Multiple Statements
-  * Predictions with constraint satisfaction heuristics: https://simpleai.readthedocs.io/en/latest/constraint_satisfaction_problems.html
+  * Player objects should contain all mechanisms for predicting and guessing.
 
 * Unit Testing:
   * Wolf_inds isn't used in stats.py
