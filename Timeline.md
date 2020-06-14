@@ -1,3 +1,6 @@
+## June 2020
+Finally got a working version of the interactive mode. Players can choose an action, make a statement, and vote on the Wolf, and the game correctly clears the GUI at the right times.
+
 ## May 2020
 This month marks the great FrozenSet refactor, which included converting the fields of every Statement fixture in the project and rewriting a lot of tests and classes. The benefits of this change were substantial, as using the same type everywhere allows stricter type-checking, faster runs, and consistency across the project thanks to a few forcibly-made regexes.
 
