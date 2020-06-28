@@ -7,12 +7,12 @@ The project executes the following steps:
 
 ### Discussion
 * Everyone wakes up and discussion begins.
-  * Players go in a circle and give statements. Other players can interject if they want, but otherwise there is one complete go-around. After that the order is randomized (players choose when they want to speak up).
-  * Each player can reveal as much information as they want, but all players must give their primary statement (I am role X and did Y.) by the end of the statement round.
-  * All players may lie - evil players must lie conceal their identity, while good players can lie to expose evil players or to learn more information.
-  * All players have access to the all solvers & prediction engines, which work on both complete and partial sets of statements.
-    * **Solvers** determine the maximum number of consistent statements that can be true at the same time (fact-checking).
-    * **Prediction Engines** convert SolverStates into prediction lists, guessing when there is incomplete information.
+* Players go in a circle and give statements. Other players can interject if they want, but otherwise there is one complete go-around. After that the order is randomized (players choose when they want to speak up).
+* Each player can reveal as much information as they want, but all players must give their primary statement (I am role X and did Y.) by the end of the statement round.
+* All players may lie - evil players must lie conceal their identity, while good players can lie to expose evil players or to learn more information.
+* All players have access to the all solvers & prediction engines, which work on both complete and partial sets of statements.
+  * **Solvers** determine the maximum number of consistent statements that can be true at the same time (fact-checking).
+  * **Prediction Engines** convert SolverStates into prediction lists, guessing when there is incomplete information.
 
 ### Voting
 * After discussion ends, all players must vote on who the Wolf is.
