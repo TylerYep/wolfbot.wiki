@@ -1,5 +1,6 @@
 ## July 2020
-Refactored the project to use absolute imports and enabled LRU caching, which helped speed up many simulation iterations, from around 34 sec per run to 13 sec for the multistatement Expectimax Wolf.
+Refactored the project to use absolute imports and enabled LRU caching, which helped speed up many simulation iterations, from around 34 sec per run to 13 sec for the multistatement Expectimax Wolf. The caching both type-checks and correctly clears itself during unit testing.
+
 Introduced Deepsource to the project to catch and automatically fix some of the more complex bugs to catch.
 
 ## June 2020
