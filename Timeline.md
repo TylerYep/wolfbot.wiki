@@ -1,3 +1,7 @@
+## July 2020
+Refactored the project to use absolute imports and enabled LRU caching, which helped speed up many simulation iterations, from around 34 sec per run to 13 sec for the multistatement Expectimax Wolf.
+Introduced Deepsource to the project to catch and automatically fix some of the more complex bugs to catch.
+
 ## June 2020
 Finally got a working version of the interactive mode. Players can choose an action, make a statement, vote on the Wolf, and the game correctly clears the GUI at the right times. Created several new classes, including KnowledgeBase, OneNightLogger, and GUIState. Refactored the Expectimax code in order to integrate with the Player classes more easily, and rearranged the files so that all players have access to the Expectimax algorithm. Added the overrides package to clarify the relationship between methods in the Player class.
 
