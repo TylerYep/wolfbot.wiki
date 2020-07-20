@@ -17,3 +17,12 @@
 
 * Small Stories:
   * better eval function for minion / tanner / wolf
+
+- Wait for a second output change in order to redo the one_night output.
+    - (hopefully it also produces better results)
+- Make find_all_player_indices return a tuple
+
+- Add lru_cache tests - figure out if I can solve the problem of changing the const values.
+    - Call the function multiple times using different values and verify they give the same results. Verify that I’m not returning any dicts or lists (mutable types)
+- Combine basic_guesses_cache with a real lru_cache?
+- Figure out if I can use a fancier cache
