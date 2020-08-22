@@ -1,5 +1,10 @@
+## August 2020
+Framed the prediction engine as a max flow problem, which seems like it would work in the general case, but not as well in my case, since most of the frozensets only contain 1 role at that point.
+
 ## July 2020
-Refactored the project to use absolute imports and enabled LRU caching, which helped speed up many simulation iterations, from around 34 sec per run to 13 sec for the multistatement Expectimax Wolf. The caching both type-checks and correctly clears itself during unit testing.
+Refactored the project to use absolute imports and enabled LRU caching, which helped speed up many simulation iterations, from around 34 sec per run to 13 sec for the multistatement Expectimax Wolf. The caching both type-checks and correctly clears itself during unit testing. I also experimented with using bits instead of frozensets. Migrating was tricky, and for some reason it turned out a lot slower than the original. Switched from role strings to Role enums, which also took a performance hit, but the clarity is quite worth it.
+
+Reworked how random numbers are used in unit testing, such that the same random number is generated every time, which makes it much easier to make changes without breaking all of the test cases. Removed all code that generates random numbers in an infinite loop.
 
 Introduced Deepsource to the project to catch and automatically fix some of the more complex bugs to catch.
 
