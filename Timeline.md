@@ -1,3 +1,15 @@
+## September 2020
+
+It is theoretically possible to explain PredictionEngine as a Max Flow problem, to solve the bipartite graph question.
+
+On the left side, we have available roles. On the right side, we have the assignments that we need.
+We create a source and a sink node. The source to the available role has edge weight equal to the number of that role available.
+
+To implement this, I need:
+- An efficient graph implementation
+- Max flow algorithm
+- Foundational rewrite of test cases to test functionality rather than implementation.
+
 ## August 2020
 Framed the prediction engine as a max flow problem, which seems like it would work in the general case, but not as well in my case, since most of the frozensets only contain 1 role at that point.
 
