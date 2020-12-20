@@ -1,6 +1,18 @@
+## December 2020
+
+Continuing work on the relaxed solver prediction engine.
+
+## November 2020
+
+Created a basic version of the companion prediction engine for the relaxed solver. Mostly Python 3.9 updates this month.
+
+## October 2020
+
+Finally got the relaxed solver working. It returns a list of all solutions instead of taking the most likely one using the largest consistent subset heuristic. The goal is to migrate this heuristic to the prediction engine, which will be able to use probabilities to better assign roles to players.
+
 ## September 2020
 
-It is theoretically possible to explain PredictionEngine as a Max Flow problem, to solve the bipartite graph question.
+It is theoretically possible to frame the prediction engine as a Max Flow problem, to solve the bipartite graph question.
 
 On the left side, we have available roles. On the right side, we have the assignments that we need.
 We create a source and a sink node. The source to the available role has edge weight equal to the number of that role available.
