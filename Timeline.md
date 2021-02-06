@@ -1,3 +1,11 @@
+## February 2021
+
+Finally fixed all of the Deepsource bugs by removing the os.system("clear") calls.
+
+## January 2021
+
+Spent this month working on the Workshop and writing an implementation of a Max Flow algorithm. I should be able to import the algorithm and Graph implementation here to use.
+
 ## December 2020
 
 Continuing work on the relaxed solver prediction engine.
