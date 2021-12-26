@@ -46,13 +46,15 @@ Simplified version (some cycles exist)
 #### src/
 ```
 main.py         (const, one_night, replay)
-const.py        ()
+enums.py
+const.py        (enums)
 |-- statements.py   (const)
 |-- util.py         (const)
 |   |-- algorithms.py   (const, statements)
 |   |-- roles/          (const, statements, util)
 |   |   |-- stats.py          (const, roles, statements)
-|   |   |   |-- predictions.py    (const, algorithms)
+|   |   |   |-- solvers/        (const)
+|   |   |   |-- predictions/    (const, algorithms)
 |   |   |   |-- generate.py       (const, algorithms, one_night, encoder)
 |   |   |   |-- encoder.py        (const, roles, statements, stats)
 |   |   |   |   |-- one_night.py        (const, util, roles, encoder, voting)
