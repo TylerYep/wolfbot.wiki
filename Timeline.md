@@ -1,3 +1,13 @@
+## December 2021
+
+Been a long year, but finally back to work. I refactored a bunch of files, cleaning up const.py, creating new util and enum modules, removing original_roles, and adding a bunch of new tooling. Onto next year!
+
+Preparing adding the Doppelgänger at some point. It's really complex logic, but should be really interesting to develop.
+
+## March 2021
+
+Wrote a rough draft of the relaxed prediction engine. No idea how well it works, so probably need to invest in some more testing infra.
+
 ## February 2021
 
 Finally fixed all of the Deepsource bugs by removing the os.system("clear") calls.
