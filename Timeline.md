@@ -1,3 +1,7 @@
+## January 2021
+
+Similar to Tesla's ability to find specific training examples, I think it should be possible via my framework to query for certain games (e.g. games where a Hunter chooses the Wolf, or games where the Insomniac becomes a Wolf). I'm not sure what the best way to implement this would be (maybe tag certain events during one_night?), but I think it will be necessary to progress the game further.
+
 ## December 2021
 
 Been a long year, but finally back to work. I refactored a bunch of files, cleaning up const.py, creating new util and enum modules, removing original_roles, and adding a bunch of new tooling. Onto next year!
