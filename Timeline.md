@@ -1,3 +1,7 @@
+## April 2022
+
+Implemented the Ford-Fulkerson Max Flow algorithm only to realize that it doesn't actually handle probability distributions. I probably need one of these algorithms instead: https://stackoverflow.com/questions/16762231/ford-fulkerson-algorithm-with-weighted-edges
+
 ## March 2022
 
 Forgot where I left off, but I made a function to print out probability distributions cleanly.
